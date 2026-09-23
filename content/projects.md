@@ -8,11 +8,12 @@ math: true
 
 {{< research_card
     status="working"
-    title="Beyond Point Parties: Phase Transitions and Institutional Selection in Multiparty Spatial Competition"
-    conference="Working in progress"
+    title="A Dynamic Model of Party Differentiation Under Electoral Competition"
+    conference="Submitted"
     year="2026"
     authors="Junjie Liu, Wencheng Lin"
     image="https://32cf906.webp.li/2026/09/beyond_point_parties.png"
+    pdf="https://arxiv.org/abs/2609.26568"
 >}}
 
 {{< research_card

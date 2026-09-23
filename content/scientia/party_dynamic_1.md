@@ -16,6 +16,8 @@ These two puzzles belong together. Before explaining why parties move apart, we 
 
 ## The Pull of the Middle
 
+![Figure 1. The same schematic electorate, with parties moving toward the median or separating. Arrows contrast possible adjustment stories, not historical estimates.](/images/scientia/party-middle-puzzle.svg)
+
 The advice to move toward the undecided voter has a long formal history. Hotelling (1929) {{< cite "hotelling1929stability" >}} supplies the classic spatial-competition starting point, and Downs (1957) {{< cite "downs1957democracy" >}} develops the electoral framework. Begin with two parties, one policy dimension, and voters who prefer the closer platform. Here *spatial* means distance in policy, rather than distance on a geographical map. The simplest utility is
 
 $$
@@ -98,6 +100,8 @@ This equation is an illustrative lag mechanism, not that paper's estimator. It s
 
 ## Who Is Doing the Moving?
 
+![Figure 2. A hypothetical party's mean moves from 0 to 0.5 when its member at -1 leaves. The remaining members stay at 0 and 1: aggregate movement can come entirely from composition.](/images/scientia/party-membership-shift.svg)
+
 Return to the adviser after the lost election. Even with a reliable map, knowing where the voters are does not determine what the party will do next. It could move toward its supporters, repeat a previous successful move, imitate a larger competitor, or refuse to budge. These are the alternatives made explicit in Laver's (2005) {{< cite "laver2005dynamics" >}} multiparty agent-based model: **Aggregator**, **Hunter**, **Predator**, and **Sticker**. Voters revise support while parties follow different adaptation rules, and the paper connects the resulting behavior to a real party system using an opinion-poll series. The party no longer needs to know the entire strategic landscape; it can learn from limited feedback. Crucially, observing where it ends up may not tell us which rule it followed. The sequence of moves becomes evidence too.
 
 Laver and Schilperoord (2007) {{< cite "laver2007endogenous" >}} extend adaptive competition so that the number and identity of parties emerge from the process. This matters when the phenomenon includes entry and disappearance: fixing the number of particles excludes part of party-system change by construction. Laver and Sergenti (2011) {{< cite "laver2011competition" >}}, *Party Competition: An Agent-Based Model*, is the book-length continuation. It is a useful route into systematic comparison of assumptions and adaptive strategies. The publisher's overview and chapter structure were checked here; this review does not claim a chapter-by-chapter assessment of the book. For a first empirical study, a fixed-party window is easier to identify. For a study of realignment, party birth, death, merger, and relabeling may be part of the dependent phenomenon.
@@ -160,6 +164,8 @@ Once separation becomes stable, another question follows: would reversing the ch
 We have reached the physical picture that made this topic appealing: stability changes, separated configurations, and potentially a memory of the path taken. But the three-member party still presents an unresolved challenge. A change in voter tolerance, a change in party membership, and a change in issue alignment might all produce a widening gap on a chart. The next step is to ask what else each explanation would make us observe.
 
 ## The Same Trajectory, Different Stories
+
+![Figure 3. A supercritical pitchfork in the illustrative normal form dz/dt = a z - z cubed, where z is signed half-separation. Solid branches are stable; the dashed branch is unstable. The two separated branches exchange party labels. This schematic is not a reproduction of the cited models and does not exhibit hysteresis.](/images/scientia/party-center-instability.svg)
 
 Together, these literatures suggest separating the observation model from the political transition it is intended to reveal. The equations that follow synthesize this distinction into proposed modeling choices; they are not attributed to a single paper above. A general structure is
 
