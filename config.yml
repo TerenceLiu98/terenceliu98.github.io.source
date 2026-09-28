@@ -43,6 +43,9 @@ menu:
     - name: "[Links]"
       url: /links
       weight: 4
+    - name: "[Wikis]"
+      url: /research-papers
+      weight: 5
 
 params:
   brand: CKLAU's WEBSITE
