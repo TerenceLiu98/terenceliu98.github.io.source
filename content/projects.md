@@ -14,6 +14,7 @@ math: true
     authors="Junjie Liu, Wencheng Lin"
     image="https://32cf906.webp.li/2026/09/beyond_point_parties.png"
     pdf="https://arxiv.org/abs/2609.26568"
+    github="https://github.com/TerenceLiu98/dynamic-model-multiparty-competition"
 >}}
 
 {{< research_card
