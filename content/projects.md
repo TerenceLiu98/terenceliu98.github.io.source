@@ -81,6 +81,7 @@ math: true
     year="2026"
     authors="Guoxin Wang$^{†}$, Junjie Liu$^{†}$, Shaowu Chen"
     image="https://32cf906.webp.li/2026/09/sparseAlign.png"
+    pdf="https://aclanthology.org/2026.findings-emnlp.291/"
 >}}
 
 {{< research_card
