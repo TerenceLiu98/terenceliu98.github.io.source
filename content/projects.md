@@ -10,7 +10,7 @@ math: true
     status="working"
     title="When Should We Trust Black-Box Out-of-Context Detectors? Auditing Post-hoc Reliability for Multimodal Misinformation"
     conference="the 20th ACM International Conference on Web Search and Data Mining"
-    year="2026"
+    year="2027"
     authors=="Guoxin Wang$^{†}$, Junjie Liu$^{†}$, Shaowu Chen"
     image="https://32cf906.webp.li/2026/11/blackbox-ooc-detector.png"
 >}}
