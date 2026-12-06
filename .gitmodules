@@ -1,6 +1,7 @@
-[submodule "themes/cklau-hugo-theme"]
-	path = themes/cklau-hugo-theme
-	url = https://github.com/TerenceLiu98/cklau-hugo-theme.git
 [submodule "themes/hugo-simplecite"]
 	path = themes/hugo-simplecite
 	url = https://github.com/joksas/hugo-simplecite.git
+[submodule "themes/hugo-herbarium"]
+	path = themes/hugo-herbarium
+	url = https://github.com/TerenceLiu98/hugo-herbarium.git
+	branch = master
