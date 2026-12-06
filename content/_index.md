@@ -11,7 +11,7 @@ I am 刘骏杰/劉駿傑, working on social science (Political Science) research
 <!--more-->
 
 
-目前在{{< ruby Dublin >}}都柏林生活{{< /ruby >}}的大湾区人[^1]，作为一个在概率和统计上花了将近 7 年的学生，实在不敢说自己对这方面有太深入的理解，大部分时间花在了计算机技术上了，但是编程的能力却是没有一点的长进，实属干啥啥不行。《Vista 看天下》有一篇文章叫做「为什么没有男人能忍住在饭桌上不聊政治？」[^2] 很有意思，提到了其实人如果发现生活的点点滴滴实际上与世界息息相关，就会不由自主的对这些曾经觉得无趣或遥远的议题感兴趣。为了以后能在网络或者饭桌上有谈资，抱着这个心态，我决定学习一下什么是学术意义上的「政治科学」，实属是狭隘。当然，形而上学的说法是为了做交叉学科研究罢，既然称之为科学，那么政治学必然需要一些"理性的分析"；抑或是它到底是不是科学，如果不是那我们如何能让它成为科学。而关于博士的套辞和申请，我也花了一篇博文的篇幅来[「指西」](/zh/post/phd-application/)，这里就不赘述。
+目前在{{< ruby Dublin >}}都柏林生活{{< /ruby >}}的大湾区人[^1]，作为一个在概率和统计上花了将近 7 年的学生，实在不敢说自己对这方面有太深入的理解，大部分时间花在了计算机技术上了，但是编程的能力却是没有一点的长进，实属干啥啥不行。《Vista 看天下》有一篇文章叫做「为什么没有男人能忍住在饭桌上不聊政治？」[^2] 很有意思，提到了其实人如果发现生活的点点滴滴实际上与世界息息相关，就会不由自主的对这些曾经觉得无趣或遥远的议题感兴趣。为了以后能在网络或者饭桌上有谈资，抱着这个心态，我决定学习一下什么是学术意义上的「政治科学」，实属是狭隘。当然，形而上学的说法是为了做交叉学科研究罢，既然称之为科学，那么政治学必然需要一些"理性的分析"；抑或是它到底是不是科学，如果不是那我们如何能让它成为科学。而关于博士的套辞和申请，我也花了一篇博文的篇幅来[「指西」](/zh/post/phd-application.zh/)，这里就不赘述。
 
 For now, I am living in Dublin, as a student who spent nearly 7 years on statistics and probability, I have to admit that in fact, the time has been "wasted" on programming. It is quite simple that I transferred from natural science to social science, to see the natural society, where constructured by the humanistic basis and norm. As part of the social norm, it is fascinating to see it from the internal. 
 
