@@ -7,8 +7,16 @@ math: true
 ---
 
 {{< research_card
+    title="Federating Trust: Reputation Scope and Joint Deviations in Multi-Agent Systems"
+    conference="The 26th International Conference on Autonomous Agents and Multiagent Systems (AAMAS)"
+    year="2027"
+    authors="Junjie Liu, Guoxin Wang"
+    image="https://32cf906.webp.li/2026/12/federated_trust.jpeg"
+>}}
+
+{{< research_card
     title="When Should We Trust Black-Box Out-of-Context Detectors? Auditing Post-hoc Reliability for Multimodal Misinformation"
-    conference="the 20th ACM International Conference on Web Search and Data Mining"
+    conference="the 20th ACM International Conference on Web Search and Data Mining (WSDM)"
     year="2027"
     authors="Guoxin Wang$^{†}$, Junjie Liu$^{†}$, Shaowu Chen"
     image="https://32cf906.webp.li/2026/11/blackbox-ooc-detector.png"
@@ -58,7 +66,7 @@ math: true
 
 {{< research_card
     title="	Differential Transfer Lenses: What Behavioural Contrasts Miss in the Residual Stream"
-    conference="The 5th Asia-Pacific Chapter of the Association for Computational Linguistics & the 15th International Joint Conference on Natural Language Processing"
+    conference="The 5th Asia-Pacific Chapter of the Association for Computational Linguistics & the 15th International Joint Conference on Natural Language Processing (AACL-IJNLP)"
     year="2026"
     authors="Junjie Liu, Yuhui Deng, Guoxin Wang"
     image="https://32cf906.webp.li/2026/04/mechanistic-interpretability.png"
@@ -76,7 +84,7 @@ math: true
 
 {{< research_card
     title="🤖 SparseAlign-OOC: Auditing News Image-Text Out-of-Context Detection with Sparse Autoencoders"
-    conference="The 2026 Conference on Empirical Methods in Natural Language Processing"
+    conference="The 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP)"
     year="2026"
     authors="Guoxin Wang$^{†}$, Junjie Liu$^{†}$, Shaowu Chen"
     image="https://32cf906.webp.li/2026/09/sparseAlign.png"
@@ -85,7 +93,7 @@ math: true
 
 {{< research_card
     title="🎭 Tracing Partisan Bias to Its Emotional Fingerprints: A Computational Approach to Mitigation"
-    conference="IEEE International Conference on Big Data"
+    conference="IEEE International Conference on Big Data (BigData)"
     year="2025"
     authors="Junjie Liu, Xi Luo, Sirong Wu, Gengchen Sun, Yuhui Deng"
     image="https://32cf906.webp.li/2026/04/tracing-partisan-bias.png"
@@ -155,4 +163,3 @@ math: true
     pdf="..."
 */>}}
 -->
-
